@@ -4,6 +4,8 @@
 *.ckpt
 *.safetensors
 
+Double_Encoder_Unet.ipynb
+
 # Jupyter checkpoint files (also worth ignoring)
 .ipynb_checkpoints/
 
