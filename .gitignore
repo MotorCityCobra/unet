@@ -5,8 +5,10 @@
 *.safetensors
 
 Double_Encoder_Unet.ipynb
+Double_Encoder_Unet_v2.ipynb
 
 # Jupyter checkpoint files (also worth ignoring)
 .ipynb_checkpoints/
 
 save_image_folder/
+scripted/
