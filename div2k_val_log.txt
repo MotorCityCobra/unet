@@ -1,0 +1,14 @@
+[VAL] Epoch 1 (step 267) | DIV2K_valid_HR (unknown X2) RGB PSNR: 29.089 dB
+[VAL] Epoch 5 (step 1335) | DIV2K_valid_HR (unknown X2) RGB PSNR: 29.764 dB
+[VAL] Epoch 10 (step 2670) | DIV2K_valid_HR (unknown X2) RGB PSNR: 29.594 dB
+[VAL] Epoch 1 (step 267) | DIV2K_valid_HR (unknown X2) RGB PSNR: 29.381 dB
+[VAL] Epoch 5 (step 1335) | DIV2K_valid_HR (unknown X2) RGB PSNR: 29.588 dB
+[VAL] Epoch 10 (step 2670) | DIV2K_valid_HR (unknown X2) RGB PSNR: 30.258 dB
+[VAL] Epoch 15 (step 4005) | DIV2K_valid_HR (unknown X2) RGB PSNR: 29.640 dB
+[VAL] Epoch 20 (step 5340) | DIV2K_valid_HR (unknown X2) RGB PSNR: 30.233 dB
+[VAL] Epoch 20 (step 5340) | DIV2K_valid_HR (unknown X2) RGB PSNR: 29.606 dB
+[VAL] Epoch 20 (step 5340) | DIV2K_valid_HR (unknown X2) RGB PSNR: 30.038 dB
+[VAL] Epoch 25 (step 6675) | DIV2K_valid_HR (unknown X2) RGB PSNR: 30.195 dB
+[VAL] Epoch 30 (step 8010) | DIV2K_valid_HR (unknown X2) RGB PSNR: 30.858 dB
+[VAL] Epoch 35 (step 9345) | DIV2K_valid_HR (unknown X2) RGB PSNR: 30.320 dB
+[VAL] Epoch 40 (step 10680) | DIV2K_valid_HR (unknown X2) RGB PSNR: 30.285 dB
